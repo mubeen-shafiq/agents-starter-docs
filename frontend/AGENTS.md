@@ -40,6 +40,24 @@ Do not silently resolve material conflicts.
 
 ---
 
+### 1.1 Companion Documentation
+
+Use these companion files when the task needs more detail than routine agent instructions:
+
+* `CUSTOMIZATION.md` for required project-specific values before adopting this template.
+* `docs/architecture.md` for frontend module, feature, core, and shared ownership.
+* `docs/api-repositories.md` for API repository, DTO, entity, and mapper guidance.
+* `docs/server-state.md` for query and mutation ownership.
+* `docs/component-design.md` for atoms, molecules, feature components, pages, and accessibility.
+* `docs/nextjs.md` for Next.js routing, rendering, and server/client boundaries.
+* `docs/vite.md` for Vite app shell, routing, environment, and build guidance.
+* `docs/testing.md` for frontend testing strategy and validation categories.
+* `examples/users-auth.md` for a Markdown users auth golden-path walkthrough.
+
+Keep hard routine rules in this `AGENTS.md`. Use companion docs for extended explanation and adoption guidance.
+
+---
+
 ## 2. Core Agent Rules
 
 ### 2.1 Think Before Coding

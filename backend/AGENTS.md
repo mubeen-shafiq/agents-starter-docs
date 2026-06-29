@@ -28,6 +28,24 @@ Do not silently resolve a material conflict. Explain it and request clarificatio
 
 ---
 
+### 1.1 Companion Documentation
+
+Use these companion files when the task needs more detail than routine agent instructions:
+
+* `CUSTOMIZATION.md` for required project-specific values before adopting this template.
+* `docs/architecture.md` for backend module, feature, and layer ownership.
+* `docs/commands-and-queries.md` for command, query, and use-case guidance.
+* `docs/persistence.md` for TypeORM, PostgreSQL, repository, transaction, and migration guidance.
+* `docs/redis.md` for Redis boundaries, keys, TTLs, and failure behavior.
+* `docs/bullmq.md` for queue boundaries, job payloads, workers, and reliability.
+* `docs/integrations.md` for third-party ports, adapters, errors, retries, and secrets.
+* `docs/testing.md` for backend testing strategy and validation categories.
+* `examples/users-auth.md` for a Markdown users auth golden-path walkthrough.
+
+Keep hard routine rules in this `AGENTS.md`. Use companion docs for extended explanation and adoption guidance.
+
+---
+
 ## 2. Core Agent Rules
 
 ### 2.1 Think Before Coding
